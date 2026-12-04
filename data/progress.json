@@ -1,6 +1,6 @@
 {
-  "currentMissionIndex": 1,
-  "lastGeneratedAt": "2026-12-03T15:54:54.738Z",
+  "currentMissionIndex": 2,
+  "lastGeneratedAt": "2026-12-04T21:30:05.221Z",
   "history": [
     {
       "date": "2026-08-24",
@@ -601,6 +601,12 @@
       "missionDay": 1,
       "title": "Robot loop instrumentation",
       "skill": "Robotics fundamentals"
+    },
+    {
+      "date": "2026-12-04",
+      "missionDay": 2,
+      "title": "Coordinate frames",
+      "skill": "Math for robotics"
     }
   ]
 }
