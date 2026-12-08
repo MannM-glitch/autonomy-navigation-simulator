@@ -1,6 +1,6 @@
 {
-  "currentMissionIndex": 4,
-  "lastGeneratedAt": "2026-12-06T21:20:22.966Z",
+  "currentMissionIndex": 5,
+  "lastGeneratedAt": "2026-12-08T03:01:04.632Z",
   "history": [
     {
       "date": "2026-08-24",
@@ -619,6 +619,12 @@
       "missionDay": 4,
       "title": "Range-sensor noise",
       "skill": "Sensor processing"
+    },
+    {
+      "date": "2026-12-08",
+      "missionDay": 5,
+      "title": "A* route planning",
+      "skill": "Motion planning"
     }
   ]
 }
