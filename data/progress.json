@@ -1,6 +1,6 @@
 {
-  "currentMissionIndex": 10,
-  "lastGeneratedAt": "2026-12-13T05:15:09.661Z",
+  "currentMissionIndex": 1,
+  "lastGeneratedAt": "2026-12-14T04:26:15.904Z",
   "history": [
     {
       "date": "2026-08-24",
@@ -655,6 +655,12 @@
       "missionDay": 10,
       "title": "Demo narrative",
       "skill": "Technical communication"
+    },
+    {
+      "date": "2026-12-14",
+      "missionDay": 1,
+      "title": "Robot loop instrumentation",
+      "skill": "Robotics fundamentals"
     }
   ]
 }
