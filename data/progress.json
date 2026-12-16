@@ -1,6 +1,6 @@
 {
-  "currentMissionIndex": 3,
-  "lastGeneratedAt": "2026-12-16T06:37:20.686Z",
+  "currentMissionIndex": 4,
+  "lastGeneratedAt": "2026-12-16T21:48:07.792Z",
   "history": [
     {
       "date": "2026-08-24",
@@ -670,9 +670,9 @@
     },
     {
       "date": "2026-12-16",
-      "missionDay": 3,
-      "title": "PID tuning",
-      "skill": "Controls"
+      "missionDay": 4,
+      "title": "Range-sensor noise",
+      "skill": "Sensor processing"
     }
   ]
 }
