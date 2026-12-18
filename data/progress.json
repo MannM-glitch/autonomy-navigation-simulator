@@ -1,6 +1,6 @@
 {
-  "currentMissionIndex": 5,
-  "lastGeneratedAt": "2026-12-17T18:28:50.142Z",
+  "currentMissionIndex": 6,
+  "lastGeneratedAt": "2026-12-18T18:09:51.778Z",
   "history": [
     {
       "date": "2026-08-24",
@@ -679,6 +679,12 @@
       "missionDay": 5,
       "title": "A* route planning",
       "skill": "Motion planning"
+    },
+    {
+      "date": "2026-12-18",
+      "missionDay": 6,
+      "title": "Trace analysis",
+      "skill": "Debugging and data"
     }
   ]
 }
