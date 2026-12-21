@@ -1,6 +1,6 @@
 {
-  "currentMissionIndex": 8,
-  "lastGeneratedAt": "2026-12-20T17:48:48.505Z",
+  "currentMissionIndex": 9,
+  "lastGeneratedAt": "2026-12-21T21:42:16.215Z",
   "history": [
     {
       "date": "2026-08-24",
@@ -697,6 +697,12 @@
       "missionDay": 8,
       "title": "Planner tests",
       "skill": "Software testing"
+    },
+    {
+      "date": "2026-12-21",
+      "missionDay": 9,
+      "title": "Obstacle stress test",
+      "skill": "Autonomy"
     }
   ]
 }
