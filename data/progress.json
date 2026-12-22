@@ -1,6 +1,6 @@
 {
-  "currentMissionIndex": 9,
-  "lastGeneratedAt": "2026-12-21T21:42:16.215Z",
+  "currentMissionIndex": 10,
+  "lastGeneratedAt": "2026-12-22T19:56:15.427Z",
   "history": [
     {
       "date": "2026-08-24",
@@ -703,6 +703,12 @@
       "missionDay": 9,
       "title": "Obstacle stress test",
       "skill": "Autonomy"
+    },
+    {
+      "date": "2026-12-22",
+      "missionDay": 10,
+      "title": "Demo narrative",
+      "skill": "Technical communication"
     }
   ]
 }
