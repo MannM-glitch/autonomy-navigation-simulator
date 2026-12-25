@@ -1,6 +1,6 @@
 {
-  "currentMissionIndex": 2,
-  "lastGeneratedAt": "2026-12-24T19:33:22.475Z",
+  "currentMissionIndex": 3,
+  "lastGeneratedAt": "2026-12-25T19:21:05.854Z",
   "history": [
     {
       "date": "2026-08-24",
@@ -721,6 +721,12 @@
       "missionDay": 2,
       "title": "Coordinate frames",
       "skill": "Math for robotics"
+    },
+    {
+      "date": "2026-12-25",
+      "missionDay": 3,
+      "title": "PID tuning",
+      "skill": "Controls"
     }
   ]
 }
