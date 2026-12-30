@@ -1,6 +1,6 @@
 {
-  "currentMissionIndex": 7,
-  "lastGeneratedAt": "2026-12-29T20:49:34.623Z",
+  "currentMissionIndex": 8,
+  "lastGeneratedAt": "2026-12-30T23:39:50.361Z",
   "history": [
     {
       "date": "2026-08-24",
@@ -751,6 +751,12 @@
       "missionDay": 7,
       "title": "ROS2-style interface map",
       "skill": "ROS2 architecture"
+    },
+    {
+      "date": "2026-12-30",
+      "missionDay": 8,
+      "title": "Planner tests",
+      "skill": "Software testing"
     }
   ]
 }
